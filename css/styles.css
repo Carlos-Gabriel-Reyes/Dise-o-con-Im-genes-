@@ -1,0 +1,51 @@
+h1{
+    text-align: center;
+    color: #333;
+    font-family: Arial, sans-serif;
+    font-size: 80px;
+}
+
+.amarillo{
+    background-color: yellow;
+    padding: 10px;
+    display: flex;
+    flex-direction: row; 
+    justify-content: space-between;
+    align-items: center;
+}
+.celeste{
+    background-color: lightblue;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.mejores{
+    height: 200px;
+    width: 200px;
+}
+.semis{
+    height: 200px;
+    width: 200px;
+}
+.rojo{
+    background-color: red;
+    padding: 10px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+
+}
+.debiles{
+    height: 200px;
+    width: 200px;
+}
+footer{
+    background-color: rgb(176, 240, 176);
+    color: black;
+    font-size: 70px;
+    text-align: center;
+    padding: 10px;
+    width: 100%;
+}
